@@ -1,0 +1,28 @@
+{
+    "name": "fish-pecho",
+    "version": "1.0.0",
+    "description": "A directory-aware command runner for fish shell - automatically run commands when entering specific directories",
+    "description_zh": "Fish shell 的目录感知命令运行器 - 进入特定目录时自动运行命令",
+    "author": "PoliZyh",
+    "url": "https://github.com/PoliZyh/fish-pecho",
+    "repository": "https://github.com/PoliZyh/fish-pecho",
+    "license": "MIT",
+    "keywords": [
+        "fish",
+        "fish-shell",
+        "directory",
+        "automation",
+        "productivity"
+    ],
+    "dependencies": {
+        "fzf": ">= 0.70.0"
+    },
+    "installation": {
+        "fisher": "fisher install PoliZyh/fish-pecho",
+        "manual": "ln -s /path/to/fish-pecho/conf.d/fish-pecho.fish ~/.config/fish/conf.d/ && ln -s /path/to/fish-pecho/functions/* ~/.config/fish/functions/ && ln -s /path/to/fish-pecho/completions/* ~/.config/fish/completions/"
+    },
+    "requires": [
+        "fish",
+        "fzf"
+    ]
+}
